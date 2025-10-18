@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIEP - Sobre Nós</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            line-height: 1.6;
+            color: #222;
+            background: #fff;
+        }
+
+        h1, h2, .titulo-sobre {
+            font-family: 'Playfair Display', serif;
+        }
+
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        header.escondido { transform: translateY(-100%); }
+        header.visivel { transform: translateY(0); }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo { display: flex; align-items: center; }
+        .logo-img { height: 100px; width: auto; }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 3rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #222;
+            font-weight: 500;
+            font-family: 'Lato', sans-serif;
+            padding: 1rem 1.5rem;
+            transition: all 0.3s ease;
+            font-size: 1.1rem;
+        }
+
+        nav a:hover, nav a.active { color: #4a90e2; }
+        .espaco-header { height: 120px; }
+
+        .container { max-width: 1100px; margin: auto; padding: 40px 20px; }
+        .introducao { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; margin-bottom: 60px; }
+        .introducao-texto { flex: 1 1 500px; }
+        .introducao-texto h1 { font-size: 42px; margin-bottom: 20px; }
+        .introducao-texto p { font-size: 18px; line-height: 1.6; max-width: 600px; }
+
+        .caracteristicas { flex: 1 1 300px; margin-top: 30px; }
+        .caracteristicas ul { list-style: none; padding-left: 0; }
+        .caracteristicas li { font-size: 18px; margin-bottom: 10px; display: flex; align-items: center; }
+        .caracteristicas li::before { content: "✔"; color: orange; font-weight: bold; margin-right: 10px; }
+
+        .titulo-sobre { text-align: center; font-size: 36px; margin-top: 60px; margin-bottom: 30px; font-weight: 700; }
+
+        .membros { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; margin-top: 20px; }
+        .membro { position: relative; width: 220px; height: auto; overflow: hidden; }
+        .membro img { width: 100%; display: block; }
+        .membro-nome { position: absolute; top: 10px; left: 0; width: 100%; text-align: center; color: white; font-size: 18px; font-weight: 500; text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8); font-family: 'Playfair Display', serif; }
+
+        .secao-video {
+            margin-top: 60px;
+            text-align: center;
+            background-color: #000000e0;
+            color: white;
+            padding: 50px 20px;
+        }
+
+        #player { width: 80%; max-width: 800px; margin: 20px auto 0; }
+
+        footer {
+            text-align: center;
+            font-size: 14px;
+            padding: 15px;
+            background-color: #f0f0f0;
+            margin-top: 50px;
+            font-family: 'Lato', sans-serif;
+        }
+
+        @media (max-width: 768px) {
+            .header-container { flex-direction: column; gap: 1rem; padding: 1rem; }
+            nav ul { gap: 1rem; }
+            .introducao { flex-direction: column; }
+            .introducao-texto h1 { font-size: 32px; }
+            .membros { gap: 20px; }
+            .membro { width: 180px; }
+            .container { padding: 20px 15px; }
+            .espaco-header { height: 140px; }
+        }
+    </style>
+</head>
+<body>
+    <header id="cabecalho" class="visivel">
+        <div class="header-container">
+            <div class="logo">
+                <img src="img/logo.png" alt="SIEP Logo" class="logo-img">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="sobre.html" class="active">Sobre Nós</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="espaco-header"></div>
+
+    <div class="container">
+        <div class="titulo-sobre">Sobre Nós</div>
+        <div class="introducao">
+            <div class="introducao-texto">
+                <h1>Bem-vindo ao SIEP.</h1>
+                <p>
+                    Desenvolvido em 2025 pela equipe 4 da turma INI3A, o SIEP é uma plataforma web responsiva voltada à gestão escolar.
+                    Criada para promover mais organização, segurança e integração no ambiente educacional, a aplicação centraliza processos
+                    importantes em um sistema seguro e acessível por computadores e dispositivos móveis.
+                </p>
+            </div>
+            <div class="caracteristicas">
+                <ul>
+                    <li>Registro de frequência.</li>
+                    <li>Controle de celulares.</li>
+                    <li>Acompanhamento Psicopedagógico.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="titulo-sobre">Desenvolvedores</div>
+        
+        <div class="membros">
+            <div class="membro"><img src="img/giovana.jpeg" alt="Giovana Mauricio"><div class="membro-nome">Giovana Mauricio</div></div>
+            <div class="membro"><img src="img/andre.jpeg" alt="André Correia"><div class="membro-nome">André Correia</div></div>
+            <div class="membro"><img src="img/gabriel.jpeg" alt="Gabriel Mariano"><div class="membro-nome">Gabriel Mariano</div></div>
+            <div class="membro"><img src="img/joao.jpeg" alt="João Pedro"><div class="membro-nome">João Pedro</div></div>
+            <div class="membro"><img src="img/livia.jpeg" alt="Lívia Talon"><div class="membro-nome">Lívia Talon</div></div>
+            <div class="membro"><img src="img/mayumi.jpeg" alt="Mayumi Shoda"><div class="membro-nome">Mayumi Shoda</div></div>
+            <div class="membro"><img src="img/tamara.jpeg" alt="Tamara Techi"><div class="membro-nome">Tamara Techi</div></div>
+        </div>
+    </div>
+
+    <div class="secao-video">
+        <h2>Descubra mais sobre nosso sistema</h2>
+        <p>Uma plataforma integrada para tornar a gestão escolar mais eficiente, segura e humanizada.</p>
+        <div id="player"></div>
+    </div>
+
+    <footer>
+        &copy; 2025 Todos os direitos reservados
+    </footer>
+
+    <script>
+        let ultimaPosicaoRolagem = 0;
+        const cabecalho = document.getElementById('cabecalho');
+        const limiteRolagem = 100;
+
+        window.addEventListener('scroll', function() {
+            const posicaoAtualRolagem = window.pageYOffset || document.documentElement.scrollTop;
+            if (posicaoAtualRolagem <= limiteRolagem) {
+                cabecalho.classList.remove('escondido');
+                cabecalho.classList.add('visivel');
+            }
+            else if (posicaoAtualRolagem > ultimaPosicaoRolagem && posicaoAtualRolagem > limiteRolagem) {
+                cabecalho.classList.add('escondido');
+                cabecalho.classList.remove('visivel');
+            }
+            else if (posicaoAtualRolagem < ultimaPosicaoRolagem) {
+                cabecalho.classList.remove('escondido');
+                cabecalho.classList.add('visivel');
+            }
+            ultimaPosicaoRolagem = posicaoAtualRolagem;
+        });
+
+        // API do YouTube
+        var tag = document.createElement('script');
+        tag.src = "https://www.youtube.com/iframe_api";
+        var firstScriptTag = document.getElementsByTagName('script')[0];
+        firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+
+        var player;
+        const youtubeLink = "https://www.youtube.com/watch?v=DF7pXdBKWKs"; //  link do YouTube aquiiiii
+
+        function extrairVideoId(link) {
+            const url = new URL(link);
+            if (url.hostname.includes("youtu.be")) {
+                return url.pathname.replace("/", "");
+            } else if (url.hostname.includes("youtube.com")) {
+                return url.searchParams.get("v");
+            }
+            return null;
+        }
+
+        function onYouTubeIframeAPIReady() {
+            const videoId = extrairVideoId(youtubeLink);
+            player = new YT.Player('player', {
+                height: '450',
+                width: '80%',
+                videoId: videoId,
+                playerVars: { autoplay: 0, controls: 1, modestbranding: 1, rel: 0 }
+            });
+        }
+    </script>
+</body>
+</html>

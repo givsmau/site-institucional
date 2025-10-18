@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIEP - Contato</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            line-height: 1.6;
+            color: #222;
+            background: #fff;
+        }
+
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* header  */
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        header.escondido {
+            transform: translateY(-100%);
+        }
+
+        header.visivel {
+            transform: translateY(0);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-img {
+            height: 100px;
+            width: auto;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 3rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #222;
+            font-weight: 500;
+            font-family: 'Lato', sans-serif;
+            padding: 1rem 1.5rem;
+            transition: all 0.3s ease;
+            font-size: 1.1rem;
+        }
+
+        nav a:hover, nav a.active {
+            color: #4a90e2;
+        }
+
+        .espaco-header {
+            height: 120px;
+        }
+
+        /* conteudo principal */
+        .container-principal {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        .secao-contato {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .informacoes-contato h1 {
+            font-size: 2.5rem;
+            color: #222;
+            margin-bottom: 1.5rem;
+            font-weight: 300;
+        }
+
+        .item-informacao {
+            display: flex;
+            margin-bottom: 1.2rem;
+            align-items: flex-start;
+        }
+
+        .rotulo-informacao {
+            font-weight: bold;
+            color: #222;
+            min-width: 160px;
+            margin-right: 1rem;
+        }
+
+        .valor-informacao {
+            color: #666;
+            flex: 1;
+        }
+
+        /* seçao do mapa */
+        .secao-mapa {
+            margin-top: 3rem;
+        }
+
+        .container-mapa {
+            background: white;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            height: 400px;
+        }
+
+        .mapa-incorporado {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* footer */
+        footer {
+            text-align: center;
+            font-size: 14px;
+            padding: 15px;
+            background-color: #f0f0f0;
+            margin-top: 50px;
+            font-family: 'Lato', sans-serif;
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                gap: 1rem;
+                padding: 1rem;
+            }
+
+            nav ul {
+                gap: 1rem;
+            }
+
+            .container-principal {
+                padding: 2rem 1rem;
+            }
+
+            .informacoes-contato h1 {
+                font-size: 2rem;
+            }
+
+            .espaco-header {
+                height: 140px;
+            }
+
+            .rotulo-informacao {
+                min-width: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header id="cabecalho" class="visivel">
+        <div class="header-container">
+            <div class="logo">
+                <img src="img/logo.png" alt="SIEP Logo" class="logo-img">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Sobre Nós</a></li>
+                    <li><a href="contato.html" class="active">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="espaco-header"></div>
+
+    <main class="container-principal">
+        <div class="secao-contato">
+            <div class="informacoes-contato">
+                <h1>Informações de Contato</h1>
+                
+                <div class="item-informacao">
+                    <span class="rotulo-informacao">Endereço:</span>
+                    <div class="valor-informacao">
+                        Av. Nações Unidas, 58-50 - Núcleo<br>
+                        Res. Pres. Geisel, Bauru - SP, 17033-260
+                    </div>
+                </div>
+                
+                <div class="item-informacao">
+                    <span class="rotulo-informacao">Telefone:</span>
+                    <span class="valor-informacao">(14) 3103-6150</span>
+                </div>
+                
+                <div class="item-informacao">
+                    <span class="rotulo-informacao">Email:</span>
+                    <span class="valor-informacao">siep.gestao@gmail.com</span>
+                </div>
+                
+                <div class="item-informacao">
+                    <span class="rotulo-informacao">Horário de funcionamento:</span>
+                    <span class="valor-informacao">
+                        Segunda a sexta, das 7h às 22h30<br>
+                        Sábado, das 7h às 12h30
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <div class="secao-mapa">
+            <div class="container-mapa">
+                <iframe 
+                    class="mapa-incorporado"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3688.8962891234567!2d-49.02774880000001!3d-22.3406304!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94bf67ba4accea4f%3A0xc015eb23d210db44!2sCol%C3%A9gio%20T%C3%A9cnico%20Industrial%20%22Prof.%20Isaac%20Portal%20Rold%C3%A1n%22%20-%20UNESP!5e0!3m2!1spt-BR!2sbr!4v1625000000000!5m2!1spt-BR!2sbr"
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2025 Todos os direitos reservados
+    </footer>
+
+    <script>
+        let ultimaPosicaoRolagem = 0;
+        const cabecalho = document.getElementById('cabecalho');
+        const limiteRolagem = 100; 
+
+        window.addEventListener('scroll', function() {
+            const posicaoAtualRolagem = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (posicaoAtualRolagem <= limiteRolagem) {
+                cabecalho.classList.remove('escondido');
+                cabecalho.classList.add('visivel');
+            } else if (posicaoAtualRolagem > ultimaPosicaoRolagem && posicaoAtualRolagem > limiteRolagem) {
+                cabecalho.classList.add('escondido');
+                cabecalho.classList.remove('visivel');
+            } else if (posicaoAtualRolagem < ultimaPosicaoRolagem) {
+                cabecalho.classList.remove('escondido');
+                cabecalho.classList.add('visivel');
+            }
+            
+            ultimaPosicaoRolagem = posicaoAtualRolagem;
+        });
+    </script>
+</body>
+</html>
